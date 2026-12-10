@@ -1,2 +1,9 @@
-/tests/resources/libemf2svg export-ignore
-/tests/resources/phpspreadsheet export-ignore
+/.gitattributes export-ignore
+/.github export-ignore
+/.gitignore export-ignore
+/.php-cs-fixer.dist.php export-ignore
+/docs export-ignore
+/phpstan.neon.dist export-ignore
+/phpunit.xml.dist export-ignore
+/properdocs.yml export-ignore
+/tests export-ignore
